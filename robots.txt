@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://spacewaves-ubg.github.io/sitemap.xml
